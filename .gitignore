@@ -1,0 +1,17 @@
+# Cache Python
+__pycache__/
+*.pyc
+
+# Environnements et secrets locaux
+.venv/
+.streamlit/secrets.toml
+.streamlit/static/
+
+# Données de test générées (régénérables via tests/generer_donnees_test.py)
+tests/donnees/
+
+# Divers
+.DS_Store
+Thumbs.db
+*.local
+docs/_survey_dump.txt

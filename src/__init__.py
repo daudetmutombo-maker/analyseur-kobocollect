@@ -1,0 +1,1 @@
+"""Analyseur KoboCollect — paquet applicatif."""

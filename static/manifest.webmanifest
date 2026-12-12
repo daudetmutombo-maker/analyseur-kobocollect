@@ -1,0 +1,25 @@
+{
+  "name": "Analyseur KoboCollect",
+  "short_name": "Analyseur Kobo",
+  "description": "Analyse des exports KoboCollect : rapport avec graphiques et narratif.",
+  "lang": "fr",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#1C3559",
+  "theme_color": "#2F5597",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

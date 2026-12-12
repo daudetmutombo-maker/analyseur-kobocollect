@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img"
+     aria-label="Analyse de données : barres croissantes et courbe de tendance">
+  <title>Analyseur KoboCollect</title>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F5597"/>
+      <stop offset="1" stop-color="#1C3559"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#fond)"/>
+  <rect x="157" y="620" width="140" height="216" rx="16" fill="#FFFFFF"/>
+  <rect x="347" y="520" width="140" height="316" rx="16" fill="#FFFFFF"/>
+  <rect x="537" y="420" width="140" height="416" rx="16" fill="#FFFFFF"/>
+  <rect x="727" y="320" width="140" height="516" rx="16" fill="#FFFFFF"/>
+  <rect x="140" y="836" width="744" height="16" fill="#B4C8E1"/>
+  <polygon points="848,203 814,271 773,193" fill="#FF9F1C"/>
+  <polyline points="227,530 417,430 607,330 797,230" fill="none" stroke="#FF9F1C" stroke-width="26"
+            stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="227" cy="530" r="30" fill="#FF9F1C" stroke="#FFFFFF" stroke-width="10"/>
+  <circle cx="417" cy="430" r="30" fill="#FF9F1C" stroke="#FFFFFF" stroke-width="10"/>
+  <circle cx="607" cy="330" r="30" fill="#FF9F1C" stroke="#FFFFFF" stroke-width="10"/>
+  <circle cx="797" cy="230" r="30" fill="#FF9F1C" stroke="#FFFFFF" stroke-width="10"/>
+</svg>
